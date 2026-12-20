@@ -43,8 +43,8 @@ This table stores information about users who can organize events or book ticket
 | email | VARCHAR(255) | Unique email address |
 | password_hash | TEXT | Hashed password |
 | role | VARCHAR(20) | User role (attendee or organizer) |
-| created_at | TIMESTAMPTZ | Record creation time |
-| updated_at | TIMESTAMPTZ | Last update time |
+| created_at | TIMESTAMP | Record creation time |
+| updated_at | TIMESTAMP | Last update time |
 
 ### 3.2 events
 
@@ -56,14 +56,14 @@ This table stores information about events created by organizers.
 | title | VARCHAR(200) | Event title |
 | description | TEXT | Event description |
 | category | VARCHAR(100) | Event category |
-| event_date | TIMESTAMPTZ | Event date and time |
+| event_date | TIMESTAMP | Event date and time |
 | location | VARCHAR(255) | Event location |
 | total_seats | INTEGER | Total available seats |
 | available_seats | INTEGER | Remaining seats |
 | price | NUMERIC(10,2) | Ticket price |
 | organizer_id | INTEGER | Foreign Key referencing users |
-| created_at | TIMESTAMPTZ | Record creation time |
-| updated_at | TIMESTAMPTZ | Last update time |
+| created_at | TIMESTAMP | Record creation time |
+| updated_at | TIMESTAMP | Last update time |
 
 ### 3.3 bookings
 
@@ -77,8 +77,8 @@ This table stores ticket booking information.
 | tickets_booked | INTEGER | Number of tickets booked |
 | total_price | NUMERIC(10,2) | Total booking amount |
 | status | VARCHAR(20) | Booking status (confirmed or cancelled) |
-| created_at | TIMESTAMPTZ | Record creation time |
-| updated_at | TIMESTAMPTZ | Last update time |
+| created_at | TIMESTAMP | Record creation time |
+| updated_at | TIMESTAMP | Last update time |
 
 ## 4. Table Relationships
 
